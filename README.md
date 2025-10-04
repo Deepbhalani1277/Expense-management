@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Expense Management System
 
 A comprehensive expense management system built with PHP, HTML, CSS, and JavaScript. This system provides a complete solution for managing employee expenses, approvals, and reimbursements with modern UI and advanced features.
@@ -261,3 +262,6 @@ For support and questions:
 ---
 
 **Built with ❤️ using PHP, Bootstrap, and modern web technologies.**
+=======
+# Expense-management
+>>>>>>> 24d5d2d707d834ca3e1ad2075abf9a413809fe4e
